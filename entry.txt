@@ -1,0 +1,4 @@
+Name: Case Law
+Hook: You're the only judge in a town that sues over everything, and every ruling you give becomes law the next plaintiff turns on you.
+Core loop: A case slides onto your bench: a goat ate the mayor's hedge. Ten words from each side, then you pick one of three rulings; yours prints into the law book: "an animal is its owner's hands." Two cases later a beekeeper is sued, citing you.
+Why replay: Every run deals three inherited laws and a fresh street of grudges, then builds the docket from your rulings; contradict yourself twice and the court dissolves, so you return to try the opposite sentence and watch a different town grow.
